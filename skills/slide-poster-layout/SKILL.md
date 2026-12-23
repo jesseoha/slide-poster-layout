@@ -1,11 +1,11 @@
 ---
-name: keynote-poster-layout
-description: "Apple Keynote and HIG-inspired structural layout rules for fixed-canvas visuals: presentation slides, executive decks, posters, event fliers, and one-pagers. Enforces one-idea-per-canvas hierarchy, 40-55% negative space, projection/print safe margins, typographic scale jumps, 60-30-10 color restraint, and executive chart/flywheel clarity. Use when designing or auditing slides, decks, posters, fliers, or infographics (complements slides for HTML/Chart.js mechanics and banner-design for social ads)."
+name: slide-poster-layout
+description: "Structural layout and visual hierarchy rules for fixed-canvas visuals: PowerPoint decks, Google Slides, Keynote, HTML presentations, posters, event fliers, and one-pagers. Enforces one-idea-per-canvas hierarchy, 40-55% negative space, projection/print safe margins, typographic scale jumps, 60-30-10 color restraint, and executive chart/flywheel clarity. Use when designing or auditing slides, decks, posters, fliers, or infographics."
 ---
 
-# Keynote and Poster Layout
+# Slide and Poster Layout
 
-Structural layout and visual hierarchy rules for fixed-canvas deliverables (presentation slides, executive decks, posters, event fliers, and one-pagers), translating Apple Keynote clarity and HIG layout discipline to non-scrolling canvases. Apply every rule below when designing or auditing a canvas; treat any violation as a finding with a concrete fix.
+Structural layout and visual hierarchy rules for fixed-canvas deliverables (PowerPoint, Google Slides, Keynote, HTML decks, posters, event fliers, and one-pagers), bringing HIG-grade visual clarity and restraint to non-scrolling canvases. Apply every rule below when designing or auditing a canvas; treat any violation as a finding with a concrete fix.
 
 ## 1. One Canvas, One Focal Point
 
@@ -13,7 +13,7 @@ Structural layout and visual hierarchy rules for fixed-canvas deliverables (pres
 - **Three-tier hierarchy (the squint test)**:
   1. **Anchor (Level 1)**: Headline, hero visual, or headline KPI. Largest scale and highest contrast; readable first from across a room.
   2. **Support (Level 2)**: Chart, flywheel, 3 to 4 short bullets, or core event details (date, time, venue).
-  3. **Metadata (Level 3)**: Source attribution, page number, footnote, or organizer line. Quiet, small, anchored to a margin.
+  3. **Metadata (Level 3)**: Source attribution, slide number, footnote, or organizer line. Quiet, small, anchored to a margin.
 
 ## 2. Negative Space and Grouping
 
@@ -23,18 +23,18 @@ Structural layout and visual hierarchy rules for fixed-canvas deliverables (pres
 
 ## 3. Grids, Alignment, and Safe Margins
 
-- **Strict alignment rails**: Snap every text block, image, chart, and footer to a shared column grid (12-column for 16:9 slides; 6- or 12-column for posters/fliers). Misaligned edges make a canvas feel amateur immediately.
+- **Strict alignment rails**: Snap every text block, image, chart, and footer to a shared column grid (12-column for 16:9 widescreen PowerPoint/slides; 6- or 12-column for posters/fliers). Misaligned edges make a canvas feel amateur immediately.
 - **Safe margins**:
-  - **16:9 Slides**: Keep all text, charts, and logos inside a `6%` to `8%` outer margin on all four sides so projectors and video overlays never clip them.
+  - **16:9 Slides (PowerPoint / Google Slides / Keynote / HTML)**: Keep all text, charts, and logos inside a `6%` to `8%` outer margin on all four sides so projectors, TVs, and video-call overlays never clip them.
   - **Posters and Fliers (A4, A3, 4:5, 9:16)**: Keep all text and logos inside an `8%` outer safe margin. For print deliverables, extend background art `3mm` beyond the trim edge (bleed).
 - **Horizontal text only**: Set all titles, labels, badges, and table headers horizontally. Never rotate, slant, or stack text vertically.
 
 ## 4. Typography Scale and Copy Budgets
 
-- **Maximum 2 typefaces**: Pair one display face (optional) with one clean body sans, or use one strong typeface family across weights.
+- **Maximum 2 typefaces**: Pair one display face (optional) with one clean body sans, or use one strong typeface family across weights. For PowerPoint files shared across Windows/Mac teams, prefer cross-platform system fonts or embed fonts cleanly.
 - **Distinct scale jumps**: Separate hierarchy levels by at least `1.5x` to `2x` in size plus weight contrast so the eye never guesses what to read first.
 - **Slide legibility**:
-  - Headline: `36pt` to `64pt` (or equivalent viewport scale).
+  - Headline: `32pt` to `54pt` (up to `64pt` on title/hero slides).
   - Body / labels: `18pt` to `24pt` minimum (never smaller than `14pt` except quiet footers).
   - Copy cap: At most 3 to 4 short points per slide, 6 to 10 words each. Move dense prose to speaker notes or a separate handout.
 - **Poster and flier distance rule**:
@@ -44,7 +44,7 @@ Structural layout and visual hierarchy rules for fixed-canvas deliverables (pres
 
 ## 5. Color Restraint (60-30-10)
 
-- **60% ground**: Clean dominant canvas (dark obsidian, warm off-white, or brand primary).
+- **60% ground**: Clean dominant canvas (crisp off-white, deep charcoal, or brand primary).
 - **30% structure**: Primary typography, secondary surfaces, and muted supporting copy.
 - **10% accent**: One high-contrast brand accent reserved strictly for the focal metric, key callout, or call to action.
 - **High contrast**: Verify strong foreground-to-background contrast on every text block, especially text placed over photography (use a subtle gradient scrim behind text, never raw text over busy imagery).
@@ -58,7 +58,7 @@ Structural layout and visual hierarchy rules for fixed-canvas deliverables (pres
 
 ## Audit Checklist (Completion Bar)
 
-Before finalizing any slide, deck, poster, or flier, verify all six items:
+Before finalizing any slide, PowerPoint deck, poster, or flier, verify all six items:
 1. Exactly one focal idea per canvas with a clear 3-tier hierarchy.
 2. At least 40% open negative space with zero decorative clutter.
 3. Strict grid alignment, safe outer margins (6% to 8% slides, 8% posters), and zero rotated text.
